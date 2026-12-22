@@ -36,5 +36,6 @@
 | 30 | Prähabilitation vor Operationen: Bringt das wirklich etwas? | episodes/ep30_Praehabilitation_vor_OP.mp3 | transcripts/ep30_transcript_de.md | translations/ep30_translation_eg.md |
 | 31 | Bluthochdruck: Ist statisches Halten wirklich besser? | episodes/ep31_Isometrie_Bluthochdruck.mp3 | transcripts/ep31_transcript_de.md | translations/ep31_translation_eg.md |
 | 32 | ACL: Kriterien für die Rückkehr zum Sport zwischen Wissenschaft und Alltag | episodes/ep32_ACL_Rueckkehr_zum_Sport.mp3 | transcripts/ep32_transcript_de.md | translations/ep32_translation_eg.md |
+| 33 | Hamstring-Verletzungen: die richtige Dosis für das Nordic-Hamstring-Training | episodes/ep33_Nordic_Hamstring.mp3 | transcripts/ep33_transcript_de.md | translations/ep33_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
