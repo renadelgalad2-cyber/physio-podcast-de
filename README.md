@@ -55,5 +55,6 @@
 | 49 | Schmerzedukation bei chronischen Rückenschmerzen: Was bringt das Erklären wirklich? | episodes/ep49_Schmerzedukation.mp3 | transcripts/ep49_transcript_de.md | translations/ep49_translation_eg.md |
 | 50 | Zentrale Sensibilisierung: Repariert Training den Mechanismus? | episodes/ep50_Sensibilisierung.mp3 | transcripts/ep50_transcript_de.md | translations/ep50_translation_eg.md |
 | 51 | CRPS — Graded Motor Imagery zwischen Evidenz und Praxis | episodes/ep51_CRPS.mp3 | transcripts/ep51_transcript_de.md | translations/ep51_translation_eg.md |
+| 52 | Deine Worte als Medikament oder Gift: Nocebo in der Klinik | episodes/ep52_Nocebo.mp3 | transcripts/ep52_transcript_de.md | translations/ep52_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
