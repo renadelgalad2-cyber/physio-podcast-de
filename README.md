@@ -7,5 +7,10 @@
 | 01 | Knieendoprothese oder konservative Therapie | episodes/ep01_Knieendoprothese_oder_konservativ.mp3 | transcripts/ep01_transcript_de.md | translations/ep01_translation_eg.md |
 | 02 | Patellofemoraler Schmerz: Quadrizeps oder Hüfte | episodes/ep02_Patellofemoral_Knie_Quads_oder_Huefte.mp3 | transcripts/ep02_transcript_de.md | translations/ep02_translation_eg.md |
 | 03 | Laufen bei chronischen Rückenschmerzen | episodes/ep03_Laufen_bei_Rueckenschmerz.mp3 | transcripts/ep03_transcript_de.md | translations/ep03_translation_eg.md |
+| 04 | Tennisellenbogen: Taugt schweres langsames Krafttraining? | episodes/ep04_Tennisarm.mp3 | transcripts/ep04_transcript_de.md | translations/ep04_translation_eg.md |
+| 05 | Nackenschmerz: Bringt manuelle Therapie zusätzlich zur Übung etwas? | episodes/ep05_Nackenschmerz.mp3 | transcripts/ep05_transcript_de.md | translations/ep05_translation_eg.md |
+| 06 | Seitliche Hüftschmerzen, erst üben, dann spritzen | episodes/ep06_Huefte.mp3 | transcripts/ep06_transcript_de.md | translations/ep06_translation_eg.md |
+| 07 | Rückkehr zum Sport nach der Sprunggelenkverstauchung: das PAASS Rahmenkonzept | episodes/ep07_Sprunggelenk.mp3 | transcripts/ep07_transcript_de.md | translations/ep07_translation_eg.md |
+| 08 | Achillessehnenansatz: Ist der Druck das Problem? | episodes/ep08_Achilles.mp3 | transcripts/ep08_transcript_de.md | translations/ep08_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
