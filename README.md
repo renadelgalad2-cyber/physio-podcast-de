@@ -53,5 +53,6 @@
 | 47 | Nach der Prostataoperation: Anleitung oder App? | episodes/ep47_Prostatektomie.mp3 | transcripts/ep47_transcript_de.md | translations/ep47_translation_eg.md |
 | 48 | Diastase nach der Geburt: Muss der Curl-up wirklich weg? | episodes/ep48_Diastase.mp3 | transcripts/ep48_transcript_de.md | translations/ep48_translation_eg.md |
 | 49 | Schmerzedukation bei chronischen Rückenschmerzen: Was bringt das Erklären wirklich? | episodes/ep49_Schmerzedukation.mp3 | transcripts/ep49_transcript_de.md | translations/ep49_translation_eg.md |
+| 50 | Zentrale Sensibilisierung: Repariert Training den Mechanismus? | episodes/ep50_Sensibilisierung.mp3 | transcripts/ep50_transcript_de.md | translations/ep50_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
