@@ -35,5 +35,6 @@
 | 29 | Frühmobilisation nach Schlaganfall: Sicherheit oder Geschwindigkeit | episodes/ep29_Fruehmobilisation_Schlaganfall.mp3 | transcripts/ep29_transcript_de.md | translations/ep29_translation_eg.md |
 | 30 | Prähabilitation vor Operationen: Bringt das wirklich etwas? | episodes/ep30_Praehabilitation_vor_OP.mp3 | transcripts/ep30_transcript_de.md | translations/ep30_translation_eg.md |
 | 31 | Bluthochdruck: Ist statisches Halten wirklich besser? | episodes/ep31_Isometrie_Bluthochdruck.mp3 | transcripts/ep31_transcript_de.md | translations/ep31_translation_eg.md |
+| 32 | ACL: Kriterien für die Rückkehr zum Sport zwischen Wissenschaft und Alltag | episodes/ep32_ACL_Rueckkehr_zum_Sport.mp3 | transcripts/ep32_transcript_de.md | translations/ep32_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
