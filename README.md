@@ -30,5 +30,6 @@
 | 24 | Herzrehabilitation: zu Hause oder im Zentrum? | episodes/ep24_CardiacRehab_Home_Centre.mp3 | transcripts/ep24_transcript_de.md | translations/ep24_translation_eg.md |
 | 25 | Autismus: Bewegung, motorische Fähigkeiten und mehr | episodes/ep25_Autism_Exercise.mp3 | transcripts/ep25_transcript_de.md | translations/ep25_translation_eg.md |
 | 26 | Herzinsuffizienz: Sportliche Rehabilitation nach REHAB-HF | episodes/ep26_Herzinsuffizienz_REHAB_HF.mp3 | transcripts/ep26_transcript_de.md | translations/ep26_translation_eg.md |
+| 27 | Lungenrehabilitation: Wann anfangen und wie dosieren | episodes/ep27_Lungenrehabilitation_ATS2023.mp3 | transcripts/ep27_transcript_de.md | translations/ep27_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
