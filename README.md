@@ -17,5 +17,6 @@
 | 11 | Erzwungenes Gebrauchstraining nach Schlaganfall: Ist die Dosis das Entscheidende? | episodes/ep11_CIMT.mp3 | transcripts/ep11_transcript_de.md | translations/ep11_translation_eg.md |
 | 12 | Kann Training den Verlauf von Parkinson bremsen | episodes/ep12_Parkinson_Exercise.mp3 | transcripts/ep12_transcript_de.md | translations/ep12_translation_eg.md |
 | 13 | Progressive Multiple Sklerose: Kognitionstraining plus Aerobic | episodes/ep13_MS_Cognition_Aerobic.mp3 | transcripts/ep13_transcript_de.md | translations/ep13_translation_eg.md |
+| 14 | Intensität beim Gehen nach unvollständiger Querschnittlähmung | episodes/ep14_SCI_Intensity.mp3 | transcripts/ep14_transcript_de.md | translations/ep14_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
