@@ -14,5 +14,6 @@
 | 08 | Achillessehnenansatz: Ist der Druck das Problem? | episodes/ep08_Achilles.mp3 | transcripts/ep08_transcript_de.md | translations/ep08_translation_eg.md |
 | 09 | Frühmobilisation nach Schlaganfall: Wann aus dem Bett? | episodes/ep09_Schlaganfall_Fruehmobilisation.mp3 | transcripts/ep09_transcript_de.md | translations/ep09_translation_eg.md |
 | 10 | Zurück zum Laufen nach einer Knochenstressverletzung: Kriterien, Last und Geduld | episodes/ep10_Running_BoneStress.mp3 | transcripts/ep10_transcript_de.md | translations/ep10_translation_eg.md |
+| 11 | Erzwungenes Gebrauchstraining nach Schlaganfall: Ist die Dosis das Entscheidende? | episodes/ep11_CIMT.mp3 | transcripts/ep11_transcript_de.md | translations/ep11_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
