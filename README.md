@@ -19,5 +19,6 @@
 | 13 | Progressive Multiple Sklerose: Kognitionstraining plus Aerobic | episodes/ep13_MS_Cognition_Aerobic.mp3 | transcripts/ep13_transcript_de.md | translations/ep13_translation_eg.md |
 | 14 | Intensität beim Gehen nach unvollständiger Querschnittlähmung | episodes/ep14_SCI_Intensity.mp3 | transcripts/ep14_transcript_de.md | translations/ep14_translation_eg.md |
 | 15 | Parkinson und die Doppelaufgabe: Fokus nach innen oder nach außen? | episodes/ep15_Parkinson_DualTask.mp3 | transcripts/ep15_transcript_de.md | translations/ep15_translation_eg.md |
+| 16 | Virtual Reality nach dem Schlaganfall: Was sich wirklich verbessert | episodes/ep16_VR_Stroke.mp3 | transcripts/ep16_transcript_de.md | translations/ep16_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
