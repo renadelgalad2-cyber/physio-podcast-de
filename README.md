@@ -58,5 +58,6 @@
 | 52 | Deine Worte als Medikament oder Gift: Nocebo in der Klinik | episodes/ep52_Nocebo.mp3 | transcripts/ep52_transcript_de.md | translations/ep52_translation_eg.md |
 | 53 | Telerehabilitation: kein minderwertiger Ersatz | episodes/ep53_Telerehabilitation.mp3 | transcripts/ep53_transcript_de.md | translations/ep53_translation_eg.md |
 | 54 | Die Smartwatch: Wer bleibt dran, und warum? | episodes/ep54_Smartwatch.mp3 | transcripts/ep54_transcript_de.md | translations/ep54_translation_eg.md |
+| 55 | Der Roboter in der Gangrehabilitation nach Schlaganfall – die Zahl, die zählt | episodes/ep55_RoboterGangrehabilitation.mp3 | transcripts/ep55_transcript_de.md | translations/ep55_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
