@@ -51,5 +51,6 @@
 | 45 | Nach der Geburt: Schützt Training den Beckenboden? | episodes/ep45_Postpartum_Beckenboden.mp3 | transcripts/ep45_transcript_de.md | translations/ep45_translation_eg.md |
 | 46 | Chronischer Beckenschmerz bei Frauen: Was wirklich hilft | episodes/ep46_Beckenschmerz_Frauen.mp3 | transcripts/ep46_transcript_de.md | translations/ep46_translation_eg.md |
 | 47 | Nach der Prostataoperation: Anleitung oder App? | episodes/ep47_Prostatektomie.mp3 | transcripts/ep47_transcript_de.md | translations/ep47_translation_eg.md |
+| 48 | Diastase nach der Geburt: Muss der Curl-up wirklich weg? | episodes/ep48_Diastase.mp3 | transcripts/ep48_transcript_de.md | translations/ep48_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
