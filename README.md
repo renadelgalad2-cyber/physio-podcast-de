@@ -21,5 +21,6 @@
 | 15 | Parkinson und die Doppelaufgabe: Fokus nach innen oder nach außen? | episodes/ep15_Parkinson_DualTask.mp3 | transcripts/ep15_transcript_de.md | translations/ep15_translation_eg.md |
 | 16 | Virtual Reality nach dem Schlaganfall: Was sich wirklich verbessert | episodes/ep16_VR_Stroke.mp3 | transcripts/ep16_transcript_de.md | translations/ep16_translation_eg.md |
 | 17 | Aphasie: Arbeitsgedächtnis, Singen und das Gehirn | episodes/ep17_Aphasia_Singing.mp3 | transcripts/ep17_transcript_de.md | translations/ep17_translation_eg.md |
+| 18 | Entwicklungsstörung der motorischen Koordination: der neue Leitfaden | episodes/ep18_DCD.mp3 | transcripts/ep18_transcript_de.md | translations/ep18_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
