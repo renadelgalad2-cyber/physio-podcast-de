@@ -1,4 +1,4 @@
-# Folge 08 — Nackenschmerz: Bringt manuelle Therapie zusätzlich zur Übung etwas?
+# Folge 05 — Nackenschmerz: Bringt manuelle Therapie zusätzlich zur Übung etwas?
 
 Podcast-Skript, zwei Sprecher: Dr. Kaya (Physiotherapie) und Dr. Hoffmann (Orthopädie).
 

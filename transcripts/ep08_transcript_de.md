@@ -1,3 +1,5 @@
+# Folge 08 — Achillessehnenansatz: Ist der Druck das Problem?
+
 Dr. Schneider: Willkommen zu einer neuen Folge. Heute geht es um die Achillessehne, genauer um den Ansatz am Fersenbein. Und um eine einfache Frage. Ist beim Ansatz eigentlich der Druck das Problem?
 
 Dr. Yilmaz: Guten Tag. Ja, und das ist eine wichtige Verschiebung. Bei der Sehne in der Mitte denken wir an Zug und an Dehnung. Am Ansatz kommt etwas dazu. Die Sehne wird zwischen Fersenbein und Haut eingeklemmt.

@@ -1,6 +1,6 @@
-# Folge 05 — Tennisellenbogen: Taugt schweres langsames Krafttraining?
+# Folge 04 — Tennisellenbogen: Taugt schweres langsames Krafttraining?
 
-**Podcast:** Physiotherapie am Punkt — Folge 05 von 60
+**Podcast:** Physiotherapie am Punkt — Folge 04 von 60
 **Zielgruppe:** Fachpublikum Physiotherapie und Orthopädie
 **Länge:** etwa fünfzehn Minuten, rund zweitausendzweihundert Wörter
 **Sprecher:** Dr. Kaya (Physiotherapie, männliche Stimme) und Dr. Hoffmann (Orthopädie, weibliche Stimme)
