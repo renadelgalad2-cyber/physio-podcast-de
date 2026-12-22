@@ -44,6 +44,7 @@
 | 38 | Sturzprävention bei älteren Menschen: Was wirkt wirklich? | episodes/ep38_Sturzpraevention.mp3 | transcripts/ep38_transcript_de.md | translations/ep38_translation_eg.md |
 | 39 | Gebrechlichkeit: Warum Krafttraining zuerst kommt | episodes/ep39_Frailty.mp3 | transcripts/ep39_transcript_de.md | translations/ep39_translation_eg.md |
 | 40 | Sarkopenie: Protein, Training oder beides? | episodes/ep40_Sarkopenie.mp3 | transcripts/ep40_transcript_de.md | translations/ep40_translation_eg.md |
+| 41 | Dual-Task-Training bei älteren Menschen: integriert oder sequenziell? | episodes/ep41_DualTask_Alter.mp3 | transcripts/ep41_transcript_de.md | translations/ep41_translation_eg.md |
 | 42 | Nach einer Hüftfraktur: Was bringt Menschen wieder zum Gehen? | episodes/ep42_Hueftfraktur.mp3 | transcripts/ep42_transcript_de.md | translations/ep42_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
