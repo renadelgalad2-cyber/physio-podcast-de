@@ -46,5 +46,6 @@
 | 40 | Sarkopenie: Protein, Training oder beides? | episodes/ep40_Sarkopenie.mp3 | transcripts/ep40_transcript_de.md | translations/ep40_translation_eg.md |
 | 41 | Dual-Task-Training bei älteren Menschen: integriert oder sequenziell? | episodes/ep41_DualTask_Alter.mp3 | transcripts/ep41_transcript_de.md | translations/ep41_translation_eg.md |
 | 42 | Nach einer Hüftfraktur: Was bringt Menschen wieder zum Gehen? | episodes/ep42_Hueftfraktur.mp3 | transcripts/ep42_transcript_de.md | translations/ep42_translation_eg.md |
+| 43 | Eine halbe Stunde weniger Sitzen: Was kleine Bewegungsänderungen wirklich leisten | episodes/ep43_Sitzen_Bewegung.mp3 | transcripts/ep43_transcript_de.md | translations/ep43_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
