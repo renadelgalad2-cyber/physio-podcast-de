@@ -26,5 +26,6 @@
 | 20 | Einseitige Lähmung bei Säuglingen: früh dran ist besser? | episodes/ep20_Infant_Hemiplegia.mp3 | transcripts/ep20_transcript_de.md | translations/ep20_translation_eg.md |
 | 21 | Frühgeborene: Entwicklungsförderung nach der Klinikentlassung | episodes/ep21_Preterm_EarlyIntervention.mp3 | transcripts/ep21_transcript_de.md | translations/ep21_translation_eg.md |
 | 22 | Zehenspitzengang bei Kindern: Gips oder Übungen? | episodes/ep22_ToeWalking.mp3 | transcripts/ep22_transcript_de.md | translations/ep22_translation_eg.md |
+| 23 | Skoliose bei Jugendlichen: Schrothübungen mit Korsett | episodes/ep23_Scoliosis_Schroth.mp3 | transcripts/ep23_transcript_de.md | translations/ep23_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
