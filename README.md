@@ -49,5 +49,6 @@
 | 43 | Eine halbe Stunde weniger Sitzen: Was kleine Bewegungsänderungen wirklich leisten | episodes/ep43_Sitzen_Bewegung.mp3 | transcripts/ep43_transcript_de.md | translations/ep43_translation_eg.md |
 | 44 | Beckenboden: Einzeltermine oder Gruppe? | episodes/ep44_Beckenboden_Einzel_Gruppe.mp3 | transcripts/ep44_transcript_de.md | translations/ep44_translation_eg.md |
 | 45 | Nach der Geburt: Schützt Training den Beckenboden? | episodes/ep45_Postpartum_Beckenboden.mp3 | transcripts/ep45_transcript_de.md | translations/ep45_translation_eg.md |
+| 46 | Chronischer Beckenschmerz bei Frauen: Was wirklich hilft | episodes/ep46_Beckenschmerz_Frauen.mp3 | transcripts/ep46_transcript_de.md | translations/ep46_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
