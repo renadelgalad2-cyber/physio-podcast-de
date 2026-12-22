@@ -63,5 +63,6 @@
 | 57 | PNF nach Schlaganfall: Gleichgewicht und Gang | episodes/ep57_PNF.mp3 | transcripts/ep57_transcript_de.md | translations/ep57_translation_eg.md |
 | 58 | Stretching: Brauchen wir PNF überhaupt noch? | episodes/ep58_Stretching.mp3 | transcripts/ep58_transcript_de.md | translations/ep58_translation_eg.md |
 | 59 | PNF bei peripheren Gelenkproblemen: Sprunggelenk und Frozen Shoulder | episodes/ep59_PNF_Gelenke.mp3 | transcripts/ep59_transcript_de.md | translations/ep59_translation_eg.md |
+| 60 | Bobath und NDT: Ist die Zeit abgelaufen? | episodes/ep60_Bobath.mp3 | transcripts/ep60_transcript_de.md | translations/ep60_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
