@@ -60,5 +60,6 @@
 | 54 | Die Smartwatch: Wer bleibt dran, und warum? | episodes/ep54_Smartwatch.mp3 | transcripts/ep54_transcript_de.md | translations/ep54_translation_eg.md |
 | 55 | Der Roboter in der Gangrehabilitation nach Schlaganfall – die Zahl, die zählt | episodes/ep55_RoboterGangrehabilitation.mp3 | transcripts/ep55_transcript_de.md | translations/ep55_translation_eg.md |
 | 56 | Virtual Reality jenseits des Schlaganfalls: Gleichgewicht und chronischer Schmerz | episodes/ep56_VirtualReality.mp3 | transcripts/ep56_transcript_de.md | translations/ep56_translation_eg.md |
+| 57 | PNF nach Schlaganfall: Gleichgewicht und Gang | episodes/ep57_PNF.mp3 | transcripts/ep57_transcript_de.md | translations/ep57_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
