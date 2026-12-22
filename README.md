@@ -12,5 +12,6 @@
 | 06 | Seitliche Hüftschmerzen, erst üben, dann spritzen | episodes/ep06_Huefte.mp3 | transcripts/ep06_transcript_de.md | translations/ep06_translation_eg.md |
 | 07 | Rückkehr zum Sport nach der Sprunggelenkverstauchung: das PAASS Rahmenkonzept | episodes/ep07_Sprunggelenk.mp3 | transcripts/ep07_transcript_de.md | translations/ep07_translation_eg.md |
 | 08 | Achillessehnenansatz: Ist der Druck das Problem? | episodes/ep08_Achilles.mp3 | transcripts/ep08_transcript_de.md | translations/ep08_translation_eg.md |
+| 09 | Frühmobilisation nach Schlaganfall: Wann aus dem Bett? | episodes/ep09_Schlaganfall_Fruehmobilisation.mp3 | transcripts/ep09_transcript_de.md | translations/ep09_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
