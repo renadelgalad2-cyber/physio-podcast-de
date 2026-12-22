@@ -38,5 +38,6 @@
 | 32 | ACL: Kriterien für die Rückkehr zum Sport zwischen Wissenschaft und Alltag | episodes/ep32_ACL_Rueckkehr_zum_Sport.mp3 | transcripts/ep32_transcript_de.md | translations/ep32_translation_eg.md |
 | 33 | Hamstring-Verletzungen: die richtige Dosis für das Nordic-Hamstring-Training | episodes/ep33_Nordic_Hamstring.mp3 | transcripts/ep33_transcript_de.md | translations/ep33_translation_eg.md |
 | 34 | Sportconcussion: Was beschleunigt die Erholung wirklich? | episodes/ep34_Sportconcussion.mp3 | transcripts/ep34_transcript_de.md | translations/ep34_translation_eg.md |
+| 35 | Trainingsbelastung und Schlaf: Was sagt eine Verletzung wirklich voraus? | episodes/ep35_Belastung_Schlaf.mp3 | transcripts/ep35_transcript_de.md | translations/ep35_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
