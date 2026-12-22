@@ -24,5 +24,6 @@
 | 18 | Entwicklungsstörung der motorischen Koordination: der neue Leitfaden | episodes/ep18_DCD.mp3 | transcripts/ep18_transcript_de.md | translations/ep18_translation_eg.md |
 | 19 | Zerebralparese: Schnellkrafttraining plus Intervalltraining auf dem Laufband | episodes/ep19_CP_Power_Interval.mp3 | transcripts/ep19_transcript_de.md | translations/ep19_translation_eg.md |
 | 20 | Einseitige Lähmung bei Säuglingen: früh dran ist besser? | episodes/ep20_Infant_Hemiplegia.mp3 | transcripts/ep20_transcript_de.md | translations/ep20_translation_eg.md |
+| 21 | Frühgeborene: Entwicklungsförderung nach der Klinikentlassung | episodes/ep21_Preterm_EarlyIntervention.mp3 | transcripts/ep21_transcript_de.md | translations/ep21_translation_eg.md |
 
 `themen_60.md` = خطة الستين موضوع مع مراجع PubMed.
